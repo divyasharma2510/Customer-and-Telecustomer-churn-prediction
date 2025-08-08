@@ -1,0 +1,101 @@
+OrderDate,Product,Category,Region,Sales
+2024-02-02,Blender,Home,East,801.9
+2024-05-29,Kettle,Home,South,341.09
+2024-09-21,Tablet,Electronics,North,286.09
+2024-09-04,Jeans,Clothing,East,108.67
+2024-04-23,Journal,Books,East,140.3
+2024-03-03,Dress,Clothing,North,226.85
+2024-03-08,Journal,Books,West,558.66
+2024-04-04,Coffee Maker,Home,East,389.58
+2024-07-06,Notebook,Books,South,689.59
+2024-01-21,Guide Book,Books,West,133.33
+2024-05-03,Guide Book,Books,North,389.72
+2024-03-29,Shoes,Clothing,East,442.32
+2024-06-01,Air Fryer,Home,South,750.77
+2024-08-04,Jeans,Clothing,North,162.61
+2024-07-04,Coffee Maker,Home,East,280.01
+2024-02-08,Toaster,Home,South,467.95
+2024-07-19,Guide Book,Books,West,997.56
+2024-08-06,Laptop,Electronics,South,925.32
+2024-09-18,Office Desk,Furniture,East,473.43
+2024-01-23,Air Fryer,Home,East,985.64
+2024-06-12,Shoes,Clothing,East,270.95
+2024-09-21,Dining Table,Furniture,East,31.86
+2024-04-10,Kettle,Home,East,867.7
+2024-04-07,Kettle,Home,North,361.13
+2024-04-01,Guide Book,Books,East,193.89
+2024-08-05,Sweater,Clothing,South,363.85
+2024-07-13,Blender,Home,North,757.25
+2024-07-07,Tablet,Electronics,North,373.46
+2024-03-13,Book,Books,East,540.36
+2024-09-14,Sofa,Furniture,South,660.26
+2024-08-27,Laptop,Electronics,West,950.88
+2024-07-20,T-Shirt,Clothing,East,857.77
+2024-08-25,Desk Chair,Furniture,South,206.4
+2024-02-05,Camera,Electronics,North,852.76
+2024-01-21,Shoes,Clothing,East,158.47
+2024-09-20,Office Desk,Furniture,North,839.55
+2024-06-28,Vacuum Cleaner,Home,East,730.7
+2024-05-04,Guide Book,Books,North,287.78
+2024-06-26,Headphones,Electronics,West,750.61
+2024-02-03,Coffee Maker,Home,West,81.8
+2024-05-05,Dining Table,Furniture,South,549.36
+2024-08-04,Vacuum Cleaner,Home,West,332.63
+2024-06-09,Headphones,Electronics,North,409.94
+2024-04-17,Jeans,Clothing,East,16.78
+2024-06-26,Jeans,Clothing,North,774.8
+2024-05-29,Blender,Home,North,26.57
+2024-06-19,Camera,Electronics,West,119.55
+2024-03-17,Camera,Electronics,West,164.72
+2024-03-27,Camera,Electronics,West,956.1
+2024-03-26,Notebook,Books,North,263.63
+2024-03-09,Desk Chair,Furniture,West,578.58
+2024-07-02,Camera,Electronics,North,410.28
+2024-08-03,Vacuum Cleaner,Home,South,679.67
+2024-08-06,Book,Books,West,668.37
+2024-05-08,Headphones,Electronics,West,480.37
+2024-01-20,Dining Table,Furniture,North,169.31
+2024-03-31,Dress,Clothing,South,668.9
+2024-03-22,Office Desk,Furniture,East,260.32
+2024-07-28,Shoes,Clothing,East,191.38
+2024-06-26,Coffee Maker,Home,North,144.5
+2024-05-20,Jacket,Clothing,North,814.89
+2024-09-18,Air Fryer,Home,West,105.86
+2024-03-26,Dress,Clothing,East,907.85
+2024-06-08,Vacuum Cleaner,Home,West,710.5
+2024-02-07,Bookshelf,Furniture,West,253.14
+2024-04-12,Notebook,Books,South,599.1
+2024-08-02,Tablet,Electronics,South,497.67
+2024-04-29,Sweater,Clothing,West,606.16
+2024-06-10,Journal,Books,North,603.64
+2024-09-02,Vacuum Cleaner,Home,South,222.06
+2024-03-28,Dining Table,Furniture,East,550.66
+2024-07-11,TV,Electronics,North,503.89
+2024-05-31,Office Desk,Furniture,West,827.91
+2024-08-22,Guide Book,Books,West,238.52
+2024-06-22,Sofa,Furniture,West,115.73
+2024-08-25,Bed,Furniture,North,400.32
+2024-01-06,Tablet,Electronics,North,745.32
+2024-01-04,Bed,Furniture,East,875.27
+2024-06-14,Tablet,Electronics,South,544.72
+2024-08-08,Blender,Home,North,919.13
+2024-03-02,Notebook,Books,South,761.66
+2024-05-27,Jeans,Clothing,South,663.69
+2024-06-28,Magazine,Books,West,102.11
+2024-01-20,Smartphone,Electronics,South,701.42
+2024-01-19,Journal,Books,East,834.94
+2024-05-20,Laptop,Electronics,North,524.01
+2024-04-18,Coffee Maker,Home,South,541.67
+2024-04-30,TV,Electronics,East,324.7
+2024-05-07,Sweater,Clothing,North,581.68
+2024-05-02,Coffee Maker,Home,West,226.57
+2024-03-09,Book,Books,West,158.2
+2024-02-01,Jacket,Clothing,East,782.62
+2024-04-14,Smartphone,Electronics,South,722.49
+2024-06-22,Coffee Maker,Home,East,454.13
+2024-04-07,Journal,Books,East,322.8
+2024-05-28,Bed,Furniture,East,522.25
+2024-07-16,Sweater,Clothing,South,976.09
+2024-02-05,Dress,Clothing,West,784.75
+2024-07-06,Book,Books,West,643.71
+2024-01-21,Air Fryer,Home,South,125.98
